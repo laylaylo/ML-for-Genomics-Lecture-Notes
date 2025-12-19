@@ -1,0 +1,275 @@
+{
+  "main": {
+    "id": "134c8879cb107362",
+    "type": "split",
+    "children": [
+      {
+        "id": "46c6e116401fa88c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "754d895b7dca1be6",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "ML/Genomics for ML/scRNA-seq.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "scRNA-seq"
+            }
+          },
+          {
+            "id": "fd6043187feafa23",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "ML/Genomics for ML/Exam Papers.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Exam Papers"
+            }
+          },
+          {
+            "id": "9e4c0d954ce8f32b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "ML/Genomics for ML/Spatial Omics.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Spatial Omics"
+            }
+          },
+          {
+            "id": "20767a3506ff201c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "ML/Genomics for ML/Metrics.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Metrics"
+            }
+          }
+        ],
+        "currentTab": 3
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "e84658d095e046f3",
+    "type": "split",
+    "children": [
+      {
+        "id": "1fcd53e296627ae7",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e3fc6b61dea4367b",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "8e5b65219ef37388",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "null",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "ff4dcb47af43d5ef",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "horizontal",
+    "width": 500.5024719238281
+  },
+  "right": {
+    "id": "b8e6ac8e6e5c2f5d",
+    "type": "split",
+    "children": [
+      {
+        "id": "19f7da4c2460cd05",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "91494753e22fe083",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "ML/Genomics for ML/DNA.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for DNA"
+            }
+          },
+          {
+            "id": "54ee0acf1d1a3e3b",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "ML/Genomics for ML/DNA.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from DNA"
+            }
+          },
+          {
+            "id": "e68921e4accc35b3",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "4f4fd2976483e3e9",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "0228cfbed9188791",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "ML/Genomics for ML/DNA.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of DNA"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "20767a3506ff201c",
+  "lastOpenFiles": [
+    "ML/Genomics for ML/Survival Analysis.md",
+    "ML/Genomics for ML/Metrics.md",
+    "ML/Genomics for ML/Genomic Variants.md",
+    "ML/Genomics for ML/bulk RNA-seq analysis.md",
+    "ML/Genomics for ML/CENTRAL DOGMA OF MOLECULAR BIOLOGY.md",
+    "ML/Genomics for ML/Spatial Omics.md",
+    "ML/Genomics for ML/Exam Papers.md",
+    "ML/Genomics for ML/scRNA-seq.md",
+    "ML/Genomics for ML/Multi-omics Integration.md",
+    "ML/Genomics for ML/Cell cycle.md",
+    "MultiOmics.png",
+    "ML/Genomics for ML/Prediction of transcription factor binding sites.md",
+    "ML/Genomics for ML/Prediction of accessibility of the chromatin from DNA sequence.md",
+    "ML/Genomics for ML/Open Chromatin.md",
+    "ML/Genomics for ML/Annotate a genome for a  given cell type.md",
+    "ML/Genomics for ML/Genomics.md",
+    "ML/Genomics for ML/Prediction of 3D structure of the chromatin.md",
+    "BroadAppOfSc.png",
+    "ML/Genomics for ML/Gene Expression.md",
+    "RNA-seq.png",
+    "ML/Genomics for ML/A guide to machine Learning for biologists.md",
+    "Attention.md",
+    "Untitled",
+    "ML/Genomics for ML/Prediction of 3D structure of proteins.md",
+    "ProteinFolding.png",
+    "Untitled 1.canvas",
+    "Untitled.canvas",
+    "ML/Models/CNNs.md",
+    "ML/Models/RNNs.md",
+    "ML/Models/SVMs.md",
+    "TranscriptionRegulation1.png",
+    "ML/Models/U-Nets.md",
+    "biLSTM.png",
+    "ML/Models",
+    "DNase-seq.png",
+    "ATAC-seq.png",
+    "ML/Genomics for ML/DNA.md",
+    "proteinTranslation.png",
+    "Many-to-one_Many-to-many_RNN.png",
+    "2025-12-08.md",
+    "ML",
+    "ML/Genomics for ML"
+  ]
+}
